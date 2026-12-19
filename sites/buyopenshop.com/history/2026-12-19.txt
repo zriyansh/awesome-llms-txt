@@ -1,0 +1,360 @@
+# Open Shop
+
+> Replacement parts and gear matched to exactly what you have, for people and their AI assistants. Car key fobs, garage door remotes, filters, batteries, bulbs, chargers, saw blades, appliance, HVAC and car parts, Christmas lights, safety signs, lash beds and more. Largest categories: Safety signs; FJ Cruiser parts; Christmas lights; Labels; Skid plates and armor; Engine air filters; Label maker tapes; Power-tool batteries.
+
+## Categories
+
+Every product category, with the item count and price range:
+
+- [AC parts](https://buyopenshop.com/products/c/ac-parts): 1 item, $15, free US shipping
+- [Air purifier filters](https://buyopenshop.com/products/c/air-purifier-filters): 8 items, $21.45 to $58.29
+- [Air purifiers](https://buyopenshop.com/products/c/air-purifiers): 1 item, $25.49, free US shipping
+- [Appliance parts](https://buyopenshop.com/products/c/appliance-parts): 12 items, $12.46 to $55.07, free US shipping
+- [Bath accessories](https://buyopenshop.com/products/c/bath-accessories): 5 items, $12.22 to $26.82, free US shipping
+- [Bathroom faucets](https://buyopenshop.com/products/c/bathroom-faucets): 1 item, $53.39, free US shipping
+- [Bathroom vanities](https://buyopenshop.com/products/c/bathroom-vanities): 1 item, $344.56, free US shipping
+- [Batteries (AA, AAA, coin)](https://buyopenshop.com/products/c/batteries-aa-aaa-coin): 7 items, $8.99 to $38.49, free US shipping
+- [Battery cable terminals](https://buyopenshop.com/products/c/battery-cable-terminals): 1 item, $12.49, free US shipping
+- [Blender parts](https://buyopenshop.com/products/c/blender-parts): 3 items, $14.99 to $80.73, free US shipping
+- [Boat wire terminals](https://buyopenshop.com/products/c/boat-wire-terminals): 1 item, $9.49, free US shipping
+- [CPAP parts](https://buyopenshop.com/products/c/cpap-parts): 7 items, $13.49 to $38.49, free US shipping
+- [Cabin air filters](https://buyopenshop.com/products/c/cabin-air-filters): 32 items, $7.99 to $52.36, free US shipping
+- [Camera batteries](https://buyopenshop.com/products/c/camera-batteries): 1 item, $23.40, free US shipping
+- [Camera power](https://buyopenshop.com/products/c/camera-power): 5 items, $11.49 to $48.49, free US shipping
+- [Capacitors](https://buyopenshop.com/products/c/capacitors): 4 items, $17.40 to $20.40, free US shipping
+- [Car body and HVAC parts](https://buyopenshop.com/products/c/car-body-and-hvac-parts): 6 items, $63.48 to $171.69, free US shipping
+- [Car phone mounts](https://buyopenshop.com/products/c/car-phone-mounts): 4 items, $18.49 to $24.49, free US shipping
+- [Car sensors and resistors](https://buyopenshop.com/products/c/car-sensors-and-resistors): 4 items, $20.99 to $147.28, free US shipping
+- [Car wireless adapters](https://buyopenshop.com/products/c/car-wireless-adapters): 1 item, $28.48, free US shipping
+- [Chainsaw chains](https://buyopenshop.com/products/c/chainsaw-chains): 3 items, $14.46 to $30.49, free US shipping
+- [Charging cables](https://buyopenshop.com/products/c/charging-cables): 4 items, $8.49 to $9.99, free US shipping
+- [Chocolate](https://buyopenshop.com/products/c/chocolate): 3 items, $68.50 to $131.49, free US shipping
+- [Christmas decor](https://buyopenshop.com/products/c/christmas-decor): 5 items, $9.48 to $13.49, free US shipping
+- [Christmas light clips](https://buyopenshop.com/products/c/christmas-light-clips): 13 items, $6.99 to $98.49, free US shipping
+- [Christmas light plugs](https://buyopenshop.com/products/c/christmas-light-plugs): 29 items, $5.99 to $23.49, free US shipping
+- [Christmas light timers](https://buyopenshop.com/products/c/christmas-light-timers): 2 items, $23.49 to $33.49, free US shipping
+- [Christmas lights](https://buyopenshop.com/products/c/christmas-lights): 121 items, $7 to $598.49, free US shipping
+- [Christmas storage](https://buyopenshop.com/products/c/christmas-storage): 5 items, $5.99 to $13.49, free US shipping
+- [Christmas tree stands](https://buyopenshop.com/products/c/christmas-tree-stands): 19 items, $18.49 to $169.76, free US shipping
+- [Christmas villages and trains](https://buyopenshop.com/products/c/christmas-village-trains): 9 items, $10.34 to $571.61, free US shipping
+- [Coffee maker filters](https://buyopenshop.com/products/c/coffee-maker-filters): 1 item, $14.40, free US shipping
+- [Cold air intakes](https://buyopenshop.com/products/c/cold-air-intakes): 3 items, $671.70 to $1098.50
+- [Convertible tops](https://buyopenshop.com/products/c/convertible-tops): 2 items, $518.50 to $1140.05, free US shipping
+- [Dash cams](https://buyopenshop.com/products/c/dash-cams): 1 item, $138.49, free US shipping
+- [Dishwasher parts](https://buyopenshop.com/products/c/dishwasher-parts): 11 items, $14.39 to $118.89, free US shipping
+- [Door locks and hardware](https://buyopenshop.com/products/c/door-locks-and-hardware): 12 items, $25.36 to $68.49, free US shipping
+- [Driver bits and sockets](https://buyopenshop.com/products/c/driver-bits-and-sockets): 1 item, $35.76, free US shipping
+- [Dryer replacement parts](https://buyopenshop.com/products/c/dryer-replacement-parts): 13 items, $6.59 to $74.50, free US shipping
+- [Dryer vents](https://buyopenshop.com/products/c/dryer-vents): 1 item, $27.94, free US shipping
+- [E-bike parts - battery](https://buyopenshop.com/products/c/e-bike-parts-battery): 1 item, $243.60, free US shipping
+- [Electric scooters](https://buyopenshop.com/products/c/electric-scooters): 5 items, $298.49 to $698.49, free US shipping
+- [Electrical receptacles](https://buyopenshop.com/products/c/electrical-receptacles): 3 items, $10.04 to $18.49, free US shipping
+- [Engine air filters](https://buyopenshop.com/products/c/engine-air-filters): 52 items, $14.50 to $123.50
+- [Exterior accessories](https://buyopenshop.com/products/c/exterior-accessories): 3 items, $142.50 to $747.25, free US shipping
+- [FJ Cruiser parts](https://buyopenshop.com/products/c/fj-cruiser-parts): 158 items, $10 to $1497.50, free US shipping
+- [Faucet and shower cartridges](https://buyopenshop.com/products/c/faucet-and-shower-cartridges): 2 items, $24.37 to $44.90, free US shipping
+- [Faucet cartridges](https://buyopenshop.com/products/c/faucet-cartridges): 7 items, $11 to $50.82, free US shipping
+- [Furnace parts](https://buyopenshop.com/products/c/furnace-parts): 6 items, $8.99 to $29.61, free US shipping
+- [Fuses](https://buyopenshop.com/products/c/fuses): 1 item, $12.49, free US shipping
+- [Garage and shop lights](https://buyopenshop.com/products/c/garage-and-shop-lights): 5 items, $23.49 to $187.39, free US shipping
+- [Garage remotes](https://buyopenshop.com/products/c/garage-remotes): 19 items, $10 to $68.49, free US shipping
+- [Garbage disposal parts](https://buyopenshop.com/products/c/garbage-disposal-parts): 1 item, $20.48, free US shipping
+- [Grill parts](https://buyopenshop.com/products/c/grill-parts): 1 item, $57.48, free US shipping
+- [HVAC air filters](https://buyopenshop.com/products/c/hvac-air-filters): 3 items, $28.46 to $100.70, free US shipping
+- [HVAC condensate pumps](https://buyopenshop.com/products/c/hvac-condensate-pumps): 1 item, $67.50, free US shipping
+- [Headlight bulbs](https://buyopenshop.com/products/c/headlight-bulbs): 14 items, $17.50 to $78.49, free US shipping
+- [Hood strut clamps](https://buyopenshop.com/products/c/hood-strut-clamps): 1 item, $8.49, free US shipping
+- [Humidifier filters](https://buyopenshop.com/products/c/humidifier-filters): 9 items, $13.80 to $98.47, free US shipping
+- [Ignition coils](https://buyopenshop.com/products/c/ignition-coils): 2 items, $39.39 to $48.49, free US shipping
+- [Interior doors](https://buyopenshop.com/products/c/interior-doors): 2 items, $129.50, free US shipping
+- [Keyless entry](https://buyopenshop.com/products/c/keyless-entry): 39 items, $7.99 to $137.76, free US shipping
+- [Kitchen faucets](https://buyopenshop.com/products/c/kitchen-faucets): 1 item, $25.48, free US shipping
+- [Label maker tapes](https://buyopenshop.com/products/c/label-maker-tapes): 41 items, $13.49 to $31.49, free US shipping
+- [Label tapes](https://buyopenshop.com/products/c/label-tapes): 9 items, $12.49 to $26.49, free US shipping
+- [Labels](https://buyopenshop.com/products/c/labels): 78 items, $6.99 to $101.95, free US shipping
+- [Laptop chargers](https://buyopenshop.com/products/c/laptop-chargers): 14 items, $9.90 to $46.40, free US shipping
+- [Lash beds](https://buyopenshop.com/products/c/lash-beds): Portable and electric lash beds, massage tables, facial beds and salon treatment tables, folding and stationary. 10 items, $98.24 to $2448.49
+- [Light bulbs and smart bulbs](https://buyopenshop.com/products/c/light-bulbs-and-smart-bulbs): 6 items, $8.99 to $38.40, free US shipping
+- [Litter boxes](https://buyopenshop.com/products/c/litter-boxes): 2 items, $108.49 to $188.43, free US shipping
+- [Macro pads](https://buyopenshop.com/products/c/macro-pads): 1 item, $37.50, free US shipping
+- [Marine bilge pumps](https://buyopenshop.com/products/c/marine-bilge-pumps): 1 item, $61.45, free US shipping
+- [Medicine cabinets](https://buyopenshop.com/products/c/medicine-cabinets): 1 item, $93.49, free US shipping
+- [Microwave parts](https://buyopenshop.com/products/c/microwave-parts): 3 items, $21.38 to $59.49, free US shipping
+- [Motor contactors](https://buyopenshop.com/products/c/motor-contactors): 1 item, $13.49, free US shipping
+- [Motorcycle batteries](https://buyopenshop.com/products/c/motorcycle-batteries): 2 items, $78.49 to $129.88, free US shipping
+- [Mower and trimmer parts](https://buyopenshop.com/products/c/mower-and-trimmer-parts): 4 items, $23.48 to $134.85, free US shipping
+- [Nutritional yeast](https://buyopenshop.com/products/c/nutritional-yeast): 1 item, $17.69, free US shipping
+- [OBD2 scanners](https://buyopenshop.com/products/c/obd2-scanners): 2 items, $22.49 to $138.45, free US shipping
+- [Off-road bumpers](https://buyopenshop.com/products/c/off-road-bumpers): 7 items, $798.45 to $1893.50, free US shipping
+- [Off-road lighting](https://buyopenshop.com/products/c/off-road-lights): 11 items, $13.45 to $1927.45, free US shipping
+- [Oil filters](https://buyopenshop.com/products/c/oil-filters): 2 items, $14.40 to $35.50, free US shipping
+- [Outdoor power equipment - deck spindle](https://buyopenshop.com/products/c/outdoor-power-equipment-deck-spindle): 1 item, $24.48, free US shipping
+- [Outdoor power equipment - mower deck belt](https://buyopenshop.com/products/c/outdoor-power-equipment-mower-deck-belt): 2 items, $26.49 to $36.49, free US shipping
+- [Outdoor wall lights](https://buyopenshop.com/products/c/outdoor-wall-lights): 1 item, $43.47, free US shipping
+- [Overland storage and mounts](https://buyopenshop.com/products/c/overland-storage): 2 items, $159.60 to $176.99, free US shipping
+- [Phone cases, screen protectors](https://buyopenshop.com/products/c/phone-cases-screen-protectors): 10 items, $5.86 to $20.49, free US shipping
+- [Pool and spa parts](https://buyopenshop.com/products/c/pool-and-spa-parts): 8 items, $22.01 to $1097.50, free US shipping
+- [Power-tool batteries](https://buyopenshop.com/products/c/power-tool-batteries): 41 items, $28.49 to $408.49, free US shipping
+- [Pressure cooker parts](https://buyopenshop.com/products/c/pressure-cooker-parts): 1 item, $23.02, free US shipping
+- [Printer drums and toner](https://buyopenshop.com/products/c/printer-drums-and-toner): 3 items, $28.78 to $108, free US shipping
+- [RV heated hoses](https://buyopenshop.com/products/c/rv-heated-hoses): 1 item, $144.49, free US shipping
+- [RV parts](https://buyopenshop.com/products/c/rv-parts): 3 items, $30.69 to $125.55, free US shipping
+- [Range and oven parts](https://buyopenshop.com/products/c/range-and-oven-parts): 22 items, $17.06 to $137.69, free US shipping
+- [Range hood filters](https://buyopenshop.com/products/c/range-hood-filters): 1 item, $34.66, free US shipping
+- [Refrigerator parts](https://buyopenshop.com/products/c/refrigerator-parts): 24 items, $16 to $149.80, free US shipping
+- [Refrigerator water filters](https://buyopenshop.com/products/c/refrigerator-water-filters): 17 items, $20.33 to $95.45, free US shipping
+- [Replacement batteries (laptop, camera)](https://buyopenshop.com/products/c/replacement-batteries-laptop-camera): 8 items, $16.49 to $85.50, free US shipping
+- [Reverse-osmosis filter sets](https://buyopenshop.com/products/c/reverse-osmosis-filter-sets): 4 items, $20.61 to $60.49, free US shipping
+- [Rock sliders](https://buyopenshop.com/products/c/rock-sliders): 2 items, $970.49 to $1248.45, free US shipping
+- [Roof racks](https://buyopenshop.com/products/c/roof-racks): 3 items, $1448.50 to $1557.50, free US shipping
+- [Safety signs](https://buyopenshop.com/products/c/safety-signs): 282 items, $8.24 to $64.76, free US shipping
+- [Saw blades, drill bits](https://buyopenshop.com/products/c/saw-blades-drill-bits): 10 items, $9.99 to $223.50, free US shipping
+- [Serpentine belts](https://buyopenshop.com/products/c/serpentine-belts): 1 item, $35.26, free US shipping
+- [Shaver heads](https://buyopenshop.com/products/c/shaver-heads): 3 items, $33.46 to $63.49, free US shipping
+- [Shower filters](https://buyopenshop.com/products/c/shower-filters): 2 items, $26.03 to $35.04, free US shipping
+- [Shower heads](https://buyopenshop.com/products/c/shower-heads): 3 items, $30.49 to $51.48, free US shipping
+- [Skid plates and armor](https://buyopenshop.com/products/c/skid-plates-armor): 71 items, $30.25 to $7182.69, free US shipping
+- [Smart plugs](https://buyopenshop.com/products/c/smart-plugs): 3 items, $19.74 to $28.49, free US shipping
+- [Sprinkler heads](https://buyopenshop.com/products/c/sprinkler-heads): 2 items, $15.98 to $17.60, free US shipping
+- [Stand mixer parts](https://buyopenshop.com/products/c/stand-mixer-parts): 1 item, $18.80, free US shipping
+- [Sump and well pump parts](https://buyopenshop.com/products/c/sump-and-well-pump-parts): 8 items, $13.49 to $222.75, free US shipping
+- [Thermostat C-wire adapters](https://buyopenshop.com/products/c/thermostat-c-wire-adapters): 6 items, $11.19 to $68.50, free US shipping
+- [Toilet repair](https://buyopenshop.com/products/c/toilet-repair): 4 items, $6.79 to $30.45, free US shipping
+- [Toilets](https://buyopenshop.com/products/c/toilets): 1 item, $162.95, free US shipping
+- [Toothbrush heads](https://buyopenshop.com/products/c/toothbrush-heads): 11 items, $7.99 to $57.12, free US shipping
+- [Vacuum parts](https://buyopenshop.com/products/c/vacuum-parts): 20 items, $3 to $126.81, free US shipping
+- [Vehicle interior accessories](https://buyopenshop.com/products/c/vehicle-interior): 1 item, $54.50, free US shipping
+- [Wall plates](https://buyopenshop.com/products/c/wall-plates): 2 items, $4.59 to $13.89, free US shipping
+- [Wall switches](https://buyopenshop.com/products/c/wall-switches): 2 items, $7.98 to $15.49, free US shipping
+- [Washer parts](https://buyopenshop.com/products/c/washer-parts): 20 items, $14.33 to $149.40, free US shipping
+- [Watch accessories](https://buyopenshop.com/products/c/watch-accessories): 1 item, $19.49, free US shipping
+- [Water heater parts](https://buyopenshop.com/products/c/water-heater-parts): 7 items, $15.47 to $41.33, free US shipping
+- [Watering timers](https://buyopenshop.com/products/c/watering-timers): 1 item, $25.49, free US shipping
+- [Whole-home air cleaner filters](https://buyopenshop.com/products/c/whole-home-air-cleaner-filters): 2 items, $220.49 to $429.17, free US shipping
+- [Wiper blades](https://buyopenshop.com/products/c/wiper-blades): 8 items, $15.49 to $47.91, free US shipping
+- [Wrestling shoes](https://buyopenshop.com/products/c/wrestling-shoes): 1 item, $34.49 to $44.49, free US shipping
+
+30-day fit guarantee: if it doesn't fit what we list it for, return it free within 30 days of purchase for a full refund.
+
+Answers come only from our records. If we have no record, we say so instead of guessing. Verified parts have their part number and key fit fields matched to the maker's catalog or FCC records, with the source and date. Unverified records say what's missing. Matched parts can be bought here through a Stripe checkout.
+
+MCP server: https://buyopenshop.com/mcp (tools: find_key_fob, find_garage_remote, find_product, check_product_fit, quote_order, create_checkout, get_order_status). Details: https://buyopenshop.com/for-agents
+
+Every product with its price, identifiers and fit data, as JSON: https://buyopenshop.com/feed.json. That file has the whole catalog. The shopping feeds and upload files below list US offers and each carries only part of the catalog: https://buyopenshop.com/google-merchant-feed.xml (Google Merchant Center), https://buyopenshop.com/openai-product-feed.jsonl (OpenAI product feed), https://buyopenshop.com/meta-feed.csv (Meta Commerce Manager) and https://buyopenshop.com/microsoft-feed.xml (Microsoft Merchant Center, also at https://buyopenshop.com/bing-feed.xml). Upload files: https://buyopenshop.com/merchant-feed.tsv (Google, as TSV) and https://buyopenshop.com/stripe-agentic-feed.csv (Stripe). Look a part up over plain HTTP by any number printed on it: https://buyopenshop.com/api/products?id=<MPN, model, UPC, OEM number, FCC ID or IC ID>, or search with ?q=. For an item we don't carry, add &source=1 and the answer may hold a sourced_offer: an item we can get for you, with its own sku, price and arrival date, fit not checked. Check one against a car or device: https://buyopenshop.com/api/products/check-fit?sku=<sku>&make=&model=&year=&device=&part_number=
+
+Shipping is free on most orders to US and Canada addresses, and any shipping charge is shown on the item's page and at checkout; every item ships to Canada at the same shipping charge unless its page shows its own Canada charge (pass ship_country CA to quote_order and create_checkout); no delivery date is promised to Canada, and Canadian duties and taxes are paid by the buyer on delivery unless the page says they are included. Only items sold for local pickup or delivery in one area can't go to Canada. Some items also have a Canadian price in CAD$, shipped from within Canada with no import duties; their page shows it. Many items ship within 1 day and arrive 1–2 days after you order; every other item shows its own window on its page, in agent tools and at checkout. Delivery guarantee: every item with a delivery window shows a guaranteed date, the last day of its window, for orders placed by 1 PM ET (later orders count from the next day), to contiguous US street addresses. Full refund of the order if it arrives after the guaranteed date, or keep it and get your money back. Items without a delivery window (local pickup or delivery, Canada) show no guarantee. Ships from supplier warehouses; location varies by item and delivery area. Alaska, Hawaii, Puerto Rico, PO boxes and APO/FPO/DPO addresses take longer. Returns: free prepaid label for US addresses (from Canada we pay for a wrong-fit, defect or damage return; a change-of-mind return is at your cost), except items marked non-returnable and items with their own terms, shown on their product page. For other items, no restocking fee; change-of-mind returns are accepted only for new, unused items in original condition, and if the item comes back used, damaged, or missing parts or packaging, the return may be declined. Most items can be returned within 30 days of purchase. If we can't ship in the time we stated, we tell you before that time, give you a new shipping date, and you can cancel for a full refund. Fit guarantee: if the part doesn't match the fit record we showed, full refund; for key fobs and garage remotes that includes after programming, key cutting or pairing. Warranty: Open Shop doesn't add a warranty of its own. Where the maker's warranty is on file, the product page states it with its source; claims under it go to the maker.
+
+Open Shop, operated by Issam Haddad. Support: support@buyopenshop.com, (415) 910-7558. Business address: 221 W 29th St, New York, NY 10001, US. Do not ship returns to this address; use the prepaid return label we send (items with their own terms follow their product page).
+
+## Store policies
+
+- [Returns and Fit Guarantee](https://buyopenshop.com/returns): Returns within 30 days of purchase with a free prepaid label, except items marked non-returnable and items with their own terms, shown on their product page. For other items, no restocking fee; change-of-mind returns are accepted only for new, unused items in original condition, and if the item comes back used, damaged, or missing parts or packaging, the return may be declined. If the part doesn't match the fit record we showed, full refund, even after programming, cutting or pairing.
+- [Shipping](https://buyopenshop.com/shipping): Shipping is free on most orders to US and Canada addresses; when an item has a shipping charge, it is shown next to the price and at checkout. Many items ship within 1 day and arrive 1–2 days after you order; every other item shows its own window. Ships from supplier warehouses; location varies by item and delivery area. Every item ships to Canada at the same shipping charge, unless its page shows its own Canada charge; no delivery date is promised to Canada, and Canadian duties, taxes and brokerage fees are collected from you on delivery unless the page says they are included. Items sold only for local pickup or delivery ship only inside that area. Some items also have a Canadian price in CAD$, shipped from within Canada with no import duties; their page shows it. Bulky items sold for local pickup or delivery only say so on their page, with their own options and fees. If we can't ship in the time we stated, we tell you and you can cancel.
+- [Terms of Sale](https://buyopenshop.com/terms): The terms for buying from Open Shop, yourself or through an AI assistant.
+- [Privacy Policy](https://buyopenshop.com/privacy): What we collect when you or your AI assistant shop here, and why.
+- [Sales Tax](https://buyopenshop.com/tax): How sales tax is shown at checkout and refunded on returns.
+
+## New products
+
+Recent additions, newest first, up to 3 per category. As a page: https://buyopenshop.com/products/new
+
+- [Honeywell HRF-R1 True HEPA Filter R, 1-Pack](https://buyopenshop.com/products/honeywell-hrf-r1-true-hepa-filter-r-1-pack): Air purifier filters, $33.49
+- [Barrina AAL20 4FT T5 LED Shop Light 1-Pack, 20W 6500K Linkable](https://buyopenshop.com/products/barrina-aal20-t5-4ft-led-shop-light-1-pack): Garage and shop lights, $23.49
+- [Kwikset Casey Privacy Door Lever, Satin Nickel, 2-Pack](https://buyopenshop.com/products/kwikset-casey-privacy-door-lever-satin-nickel-2-pack): Door locks and hardware, $44.38
+- [Amazon Basics Front Door Handleset with Shelby Lever, Single Cylinder, Satin Nickel](https://buyopenshop.com/products/amazon-basics-front-door-handleset-shelby-lever-single-cylinder-satin-nickel): Door locks and hardware, $35.03
+- [BesLowe Modern Black Outdoor Wall Lights, 12.8 in, 2-Pack](https://buyopenshop.com/products/beslowe-modern-black-outdoor-wall-lights-12-8-in-2-pack): Outdoor wall lights, $43.47
+- [VFAUOSIT Pull-Down Kitchen Faucet, Brushed Nickel, Single Handle](https://buyopenshop.com/products/vfauosit-pull-down-kitchen-faucet-brushed-nickel-single-handle): Kitchen faucets, $25.48
+- [HABIUBIU 20 x 26 in Aluminum Medicine Cabinet with Mirror, Recessed or Surface Mount](https://buyopenshop.com/products/habiubiu-20-x-26-in-aluminum-medicine-cabinet-recessed-or-surface-mount): Medicine cabinets, $93.49
+- [KLJKPA Brushed Nickel Bathroom Accessories Set, 4-Piece, 24 in Towel Bar](https://buyopenshop.com/products/kljkpa-brushed-nickel-bathroom-accessories-set-4-piece-24-in-towel-bar): Bath accessories, $18.48
+- [Design House Wyndham 591198 24 in White Bathroom Vanity with Cultured Marble Top and Integrated Sink, Ready to Assemble](https://buyopenshop.com/products/design-house-591198-wyndham-24-in-white-bathroom-vanity-cultured-marble-top): Bathroom vanities, $344.56
+- [Masonite 07498 6-Panel Hollow Core Prehung Interior Door, Right-Hand, 32 x 80 in](https://buyopenshop.com/products/masonite-07498-6-panel-hollow-core-prehung-door-right-hand): Interior doors, $129.50
+- [Brother TZeB51 Laminated Label Tape, Black on Fluorescent Orange, 24 mm x 5 m](https://buyopenshop.com/products/brother-tzeb51-laminated-label-tape-black-on-fluorescent-orange-24mm): Label maker tapes, $22.99
+- [Brother TZeB41 Laminated Label Tape, Black on Fluorescent Orange, 18 mm x 5 m](https://buyopenshop.com/products/brother-tzeb41-laminated-label-tape-black-on-fluorescent-orange-18mm): Label maker tapes, $19.99
+- [Brother TZe741 Laminated Label Tape, Black on Green, 18 mm x 8 m](https://buyopenshop.com/products/brother-tze741-laminated-label-tape-black-on-green-18mm): Label maker tapes, $18.49
+- [Avery 6467 Removable ID Labels, 1/2 x 1-3/4 in, 2000 White Labels, Laser and Inkjet](https://buyopenshop.com/products/avery-6467-removable-id-labels-1-2-x-1-3-4-in-2000-laser-and-inkjet): Labels, $34.70
+- [Avery 18667 Easy Peel Clear Return Address Labels, 1/2 x 1-3/4 in, 800 Clear Labels, Inkjet](https://buyopenshop.com/products/avery-18667-easy-peel-clear-return-address-labels-1-2-x-1-3-4-in-800-inkjet): Labels, $17.00
+- [Avery 8662 Easy Peel Clear Address Labels, 1-1/3 x 4 in, 350 Clear Labels, Inkjet](https://buyopenshop.com/products/avery-8662-easy-peel-clear-address-labels-1-1-3-x-4-in-350-inkjet): Labels, $38.14
+- [Govee H702C Smart Outdoor S14 Bulb String Lights 2 - 144ft](https://buyopenshop.com/products/govee-h702c-smart-outdoor-s14-bulb-string-lights-2-144ft): Christmas lights, $158.49
+- [Govee H7027 Outdoor Clear Bulb String Lights - 144ft](https://buyopenshop.com/products/govee-h7027-outdoor-clear-bulb-string-lights-144ft): Christmas lights, $138.49
+- [Govee H7057 Outdoor Flood Lights 2 - 4 Pack](https://buyopenshop.com/products/govee-h7057-outdoor-flood-lights-2-4-pack): Christmas lights, $118.49
+- [Wintergreen Lighting 88366 White Christmas Light Plug, Polarized Male Zip Plug, SPT2, 10-Pack](https://buyopenshop.com/products/wintergreen-lighting-88366-white-christmas-light-plug-polarized-male-zip-plug-sp): Christmas light plugs, $10.90
+- [Wintergreen Lighting 88290 Green Christmas Light Plug, Polarized Male Zip Plug, SPT2, 10-Pack](https://buyopenshop.com/products/wintergreen-lighting-88290-green-christmas-light-plug-polarized-male-zip-plug-sp): Christmas light plugs, $10.90
+- [Wintergreen Lighting 88354 Brown Christmas Light Plug, Polarized Male Zip Plug, SPT2, 10-Pack](https://buyopenshop.com/products/wintergreen-lighting-88354-brown-christmas-light-plug-polarized-male-zip-plug-sp): Christmas light plugs, $10.90
+- [Metal Tech 4x4 MT-GSJ-44110 Rear Link Bundle (Upper and Lower Links) for Toyota FJ Cruiser 2007-2014](https://buyopenshop.com/products/metal-tech-mt-gsj-44110-fj-cruiser-rear-link-bundle-upper-lower-links): FJ Cruiser parts, $923.45
+- [Metal Tech 4x4 MT-34217 Standard Rear Hitch Receiver, 2 in for Toyota FJ Cruiser](https://buyopenshop.com/products/metal-tech-mt-34217-standard-rear-receiver): FJ Cruiser parts, $123.45
+- [Warrior Products BKNOB D1240 Replacement 3/8 in Knobs for Warrior Mounts, Pair for Toyota FJ Cruiser 2007-2014](https://buyopenshop.com/products/warrior-bknob-d1240-replacement-knobs-warrior-mounts): FJ Cruiser parts, $10.00
+- [Brimar G4817-BK Danger Carbon Dioxide Sign, 14 in x 10 in, .055 in Polyethylene Plastic](https://buyopenshop.com/products/brimar-g4817-bk-danger-carbon-dioxide-sign-14in-x-10in): Safety signs, $12.92
+- [Brimar A5181-AO Fire Door Keep Closed Sign, 12 in x 4 in, 3.5 Mil InfiniStick Vinyl Label](https://buyopenshop.com/products/brimar-a5181-ao-fire-door-keep-closed-sign-12in-x-4in): Safety signs, $17.61
+- [Brimar G4816-BK Danger Do Not Enter Chemicals In Use Sign, 14 in x 10 in, .055 in Polyethylene Plastic](https://buyopenshop.com/products/brimar-g4816-bk-danger-do-not-enter-chemicals-in-use-sign-14in-x-10in): Safety signs, $12.92
+- [Diode Dynamics DD0022P Pure White Map Light LEDs for 2007-2014 Toyota FJ Cruiser, Pair](https://buyopenshop.com/products/diode-dynamics-dd0022p-fj-cruiser-map-light-leds): Off-road lighting, $13.45
+- [ICON K53061 Stage 1 Suspension System for 2010-2014 Toyota FJ Cruiser, 0-3.5 in Lift](https://buyopenshop.com/products/icon-k53061-fj-cruiser-stage-1-suspension): Skid plates and armor, $2192.79
+- [ICON K53051 Stage 1 Suspension System for 2007-2009 Toyota FJ Cruiser, 0-3.5 in Lift](https://buyopenshop.com/products/icon-k53051-fj-cruiser-stage-1-suspension): Skid plates and armor, $2192.79
+- [King 25001-133 2.5 Remote Reservoir Front Coilovers for 2010-2014 Toyota FJ Cruiser Without KDSS](https://buyopenshop.com/products/king-25001-133-fj-cruiser-front-coilovers): Skid plates and armor, $1803.50
+- [AJT Design 00176 Climate Control Knobs for 2007-2014 Toyota FJ Cruiser, Black, 3-Pack](https://buyopenshop.com/products/ajt-design-00176-fj-cruiser-climate-knobs): Vehicle interior accessories, $54.50
+- [Diode Dynamics DD2058 HD LED Mirror Halos, Switchback, for 2007-2014 Toyota FJ Cruiser, Pair](https://buyopenshop.com/products/diode-dynamics-dd2058-fj-cruiser-mirror-led-halos): Off-road lighting, $83.45
+- [Diode Dynamics DD2068 HD LED Halos, Switchback, for 2007-2014 Toyota FJ Cruiser, Pair](https://buyopenshop.com/products/diode-dynamics-dd2068-fj-cruiser-hd-led-halos): Off-road lighting, $133.45
+- [Red Sleigh 77451 Stationary Tree Stand, for Trees 14 ft](https://buyopenshop.com/products/red-sleigh-77451-stationary-tree-stand-for-trees-14-ft): Christmas tree stands, $38.49
+- [Red Sleigh 77448 Stationary Tree Stand, 26 in, for Full Trees 6.5-7.5 ft](https://buyopenshop.com/products/red-sleigh-77448-stationary-tree-stand-26-in-for-full-trees-6-5-7-5-ft): Christmas tree stands, $38.49
+- [Red Sleigh 77447 Stationary Tree Stand, 24 in, for Slender Trees 6.5-7.5 ft](https://buyopenshop.com/products/red-sleigh-77447-stationary-tree-stand-24-in-for-slender-trees-6-5-7-5-ft): Christmas tree stands, $28.49
+- [Wintergreen Lighting 83409 2-Wire & 3-Wire, 13mm (1/2 in), Mounting Clips, 100 Pcs](https://buyopenshop.com/products/wintergreen-lighting-83409-2-wire-3-wire-13mm-1-2-in-mounting-clips-100-pcs): Christmas light clips, $6.99
+- [Wintergreen Lighting 76437 3/16 in White Sculpture Clip, 100 Pack](https://buyopenshop.com/products/wintergreen-lighting-76437-3-16-in-white-sculpture-clip-100-pack): Christmas light clips, $13.50
+
+## Key fobs
+
+- [Find a key fob by car or FCC ID](https://buyopenshop.com/key-fobs)
+- [What goes into the cost of a replacement fob](https://buyopenshop.com/key-fobs/cost)
+- [2014–15 Honda Civic, push-button start](https://buyopenshop.com/key-fobs/honda-civic-2014-2015-push-button-key-fob): FCC ID ACJ932HK1210A
+- [2014–16 Toyota Corolla, turn-key](https://buyopenshop.com/key-fobs/toyota-corolla-2014-2016-turn-key-fob): FCC ID HYQ12BDM or HYQ12BEL
+- [2018–20 Toyota Camry, turn-key](https://buyopenshop.com/key-fobs/toyota-camry-2018-2020-turn-key-fob): FCC ID HYQ12BFB
+
+## Garage door remotes
+
+- [Find a remote by opener brand and learn button](https://buyopenshop.com/garage-remotes)
+- [LiftMaster white learn button](https://buyopenshop.com/garage-remotes/liftmaster-white-learn-2025-present-remote)
+- [LiftMaster yellow learn button](https://buyopenshop.com/garage-remotes/liftmaster-yellow-learn-2011-2022-remote)
+- [LiftMaster purple learn button](https://buyopenshop.com/garage-remotes/liftmaster-purple-learn-2005-2014-remote)
+- [LiftMaster red/orange learn button](https://buyopenshop.com/garage-remotes/liftmaster-red-orange-learn-1997-2005-remote)
+- [LiftMaster green learn button](https://buyopenshop.com/garage-remotes/liftmaster-green-learn-1994-1997-remote)
+- [Chamberlain white learn button](https://buyopenshop.com/garage-remotes/chamberlain-white-learn-2025-present-remote)
+- [Chamberlain yellow learn button](https://buyopenshop.com/garage-remotes/chamberlain-yellow-learn-2011-2022-remote)
+- [Chamberlain purple learn button](https://buyopenshop.com/garage-remotes/chamberlain-purple-learn-2005-2014-remote)
+- [Chamberlain red/orange learn button](https://buyopenshop.com/garage-remotes/chamberlain-red-orange-learn-1997-2005-remote)
+- [Chamberlain green learn button](https://buyopenshop.com/garage-remotes/chamberlain-green-learn-1994-1997-remote)
+- [Genie Intellicode, Learn Code button](https://buyopenshop.com/garage-remotes/genie-intellicode-learn-code-button-1995-present-remote)
+- [Genie Intellicode, Program/Set button](https://buyopenshop.com/garage-remotes/genie-intellicode-program-set-button-2010-present-remote)
+- [Craftsman, universal remotes only](https://buyopenshop.com/garage-remotes/craftsman-learn-color-universal-only-remote)
+
+## Parts and accessories
+
+Genuine parts and aftermarket parts are separate products with separate pages. A genuine part is made by the brand in its title. It is titled "Genuine OEM <brand> <part number> <part name>" where a recorded source calls it genuine OEM, or "Genuine <brand> <part number> <part name>" where the source says genuine only; a part titled with its brand and part number alone is that brand's part, with no genuine or OEM wording. An aftermarket part is made by another company to fit the OEM part named after "replaces" in its title. Some part pages add fit proof: OEM cross-reference numbers, vehicles or models from OEM catalogs, FCC grants and sourced specs, each with its source and the date. On an aftermarket page, the OEM numbers are the numbers the part replaces, and the OEM catalog and FCC records show the fit of that OEM part.
+
+Every part with its MPN, model, FCC ID, UPC, price and fit data, one line each: https://buyopenshop.com/llms-full.txt. The same data as JSON: https://buyopenshop.com/feed.json.
+
+- [All parts and accessories by category](https://buyopenshop.com/products). Each part page states what it fits as exact models, the OEM numbers it replaces and what it doesn't fit, with the maker, OEM catalog or authorized dealer page each claim was read on and the date it was checked.
+- [AC parts](https://buyopenshop.com/products/c/ac-parts): 1 item
+- [Air purifier filters](https://buyopenshop.com/products/c/air-purifier-filters): 8 items
+- [Air purifiers](https://buyopenshop.com/products/c/air-purifiers): 1 item
+- [Appliance parts](https://buyopenshop.com/products/c/appliance-parts): 12 items
+- [Bath accessories](https://buyopenshop.com/products/c/bath-accessories): 5 items
+- [Bathroom faucets](https://buyopenshop.com/products/c/bathroom-faucets): 1 item
+- [Bathroom vanities](https://buyopenshop.com/products/c/bathroom-vanities): 1 item
+- [Batteries (AA, AAA, coin)](https://buyopenshop.com/products/c/batteries-aa-aaa-coin): 7 items
+- [Battery cable terminals](https://buyopenshop.com/products/c/battery-cable-terminals): 1 item
+- [Blender parts](https://buyopenshop.com/products/c/blender-parts): 3 items
+- [Boat wire terminals](https://buyopenshop.com/products/c/boat-wire-terminals): 1 item
+- [CPAP parts](https://buyopenshop.com/products/c/cpap-parts): 7 items
+- [Cabin air filters](https://buyopenshop.com/products/c/cabin-air-filters): 32 items
+- [Camera batteries](https://buyopenshop.com/products/c/camera-batteries): 1 item
+- [Camera power](https://buyopenshop.com/products/c/camera-power): 5 items
+- [Capacitors](https://buyopenshop.com/products/c/capacitors): 4 items
+- [Car body and HVAC parts](https://buyopenshop.com/products/c/car-body-and-hvac-parts): 6 items
+- [Car phone mounts](https://buyopenshop.com/products/c/car-phone-mounts): 4 items
+- [Car sensors and resistors](https://buyopenshop.com/products/c/car-sensors-and-resistors): 4 items
+- [Car wireless adapters](https://buyopenshop.com/products/c/car-wireless-adapters): 1 item
+- [Chainsaw chains](https://buyopenshop.com/products/c/chainsaw-chains): 3 items
+- [Charging cables](https://buyopenshop.com/products/c/charging-cables): 4 items
+- [Chocolate](https://buyopenshop.com/products/c/chocolate): 3 items
+- [Christmas decor](https://buyopenshop.com/products/c/christmas-decor): 5 items
+- [Christmas light clips](https://buyopenshop.com/products/c/christmas-light-clips): 13 items
+- [Christmas light plugs](https://buyopenshop.com/products/c/christmas-light-plugs): 29 items
+- [Christmas light timers](https://buyopenshop.com/products/c/christmas-light-timers): 2 items
+- [Christmas lights](https://buyopenshop.com/products/c/christmas-lights): 121 items
+- [Christmas storage](https://buyopenshop.com/products/c/christmas-storage): 5 items
+- [Christmas tree stands](https://buyopenshop.com/products/c/christmas-tree-stands): 19 items
+- [Christmas villages and trains](https://buyopenshop.com/products/c/christmas-village-trains): 9 items
+- [Coffee maker filters](https://buyopenshop.com/products/c/coffee-maker-filters): 1 item
+- [Cold air intakes](https://buyopenshop.com/products/c/cold-air-intakes): 3 items
+- [Convertible tops](https://buyopenshop.com/products/c/convertible-tops): 2 items
+- [Dash cams](https://buyopenshop.com/products/c/dash-cams): 1 item
+- [Dishwasher parts](https://buyopenshop.com/products/c/dishwasher-parts): 11 items
+- [Door locks and hardware](https://buyopenshop.com/products/c/door-locks-and-hardware): 12 items
+- [Driver bits and sockets](https://buyopenshop.com/products/c/driver-bits-and-sockets): 1 item
+- [Dryer replacement parts](https://buyopenshop.com/products/c/dryer-replacement-parts): 13 items
+- [Dryer vents](https://buyopenshop.com/products/c/dryer-vents): 1 item
+- [E-bike parts - battery](https://buyopenshop.com/products/c/e-bike-parts-battery): 1 item
+- [Electric scooters](https://buyopenshop.com/products/c/electric-scooters): 5 items
+- [Electrical receptacles](https://buyopenshop.com/products/c/electrical-receptacles): 3 items
+- [Engine air filters](https://buyopenshop.com/products/c/engine-air-filters): 52 items
+- [Exterior accessories](https://buyopenshop.com/products/c/exterior-accessories): 3 items
+- [FJ Cruiser parts](https://buyopenshop.com/products/c/fj-cruiser-parts): 158 items
+- [Faucet and shower cartridges](https://buyopenshop.com/products/c/faucet-and-shower-cartridges): 2 items
+- [Faucet cartridges](https://buyopenshop.com/products/c/faucet-cartridges): 7 items
+- [Furnace parts](https://buyopenshop.com/products/c/furnace-parts): 6 items
+- [Fuses](https://buyopenshop.com/products/c/fuses): 1 item
+- [Garage and shop lights](https://buyopenshop.com/products/c/garage-and-shop-lights): 5 items
+- [Garage remotes](https://buyopenshop.com/products/c/garage-remotes): 19 items
+- [Garbage disposal parts](https://buyopenshop.com/products/c/garbage-disposal-parts): 1 item
+- [Grill parts](https://buyopenshop.com/products/c/grill-parts): 1 item
+- [HVAC air filters](https://buyopenshop.com/products/c/hvac-air-filters): 3 items
+- [HVAC condensate pumps](https://buyopenshop.com/products/c/hvac-condensate-pumps): 1 item
+- [Headlight bulbs](https://buyopenshop.com/products/c/headlight-bulbs): 14 items
+- [Hood strut clamps](https://buyopenshop.com/products/c/hood-strut-clamps): 1 item
+- [Humidifier filters](https://buyopenshop.com/products/c/humidifier-filters): 9 items
+- [Ignition coils](https://buyopenshop.com/products/c/ignition-coils): 2 items
+- [Interior doors](https://buyopenshop.com/products/c/interior-doors): 2 items
+- [Keyless entry](https://buyopenshop.com/products/c/keyless-entry): 39 items
+- [Kitchen faucets](https://buyopenshop.com/products/c/kitchen-faucets): 1 item
+- [Label maker tapes](https://buyopenshop.com/products/c/label-maker-tapes): 41 items
+- [Label tapes](https://buyopenshop.com/products/c/label-tapes): 9 items
+- [Labels](https://buyopenshop.com/products/c/labels): 78 items
+- [Laptop chargers](https://buyopenshop.com/products/c/laptop-chargers): 14 items
+- [Lash beds](https://buyopenshop.com/products/c/lash-beds): 10 items
+- [Light bulbs and smart bulbs](https://buyopenshop.com/products/c/light-bulbs-and-smart-bulbs): 6 items
+- [Litter boxes](https://buyopenshop.com/products/c/litter-boxes): 2 items
+- [Macro pads](https://buyopenshop.com/products/c/macro-pads): 1 item
+- [Marine bilge pumps](https://buyopenshop.com/products/c/marine-bilge-pumps): 1 item
+- [Medicine cabinets](https://buyopenshop.com/products/c/medicine-cabinets): 1 item
+- [Microwave parts](https://buyopenshop.com/products/c/microwave-parts): 3 items
+- [Motor contactors](https://buyopenshop.com/products/c/motor-contactors): 1 item
+- [Motorcycle batteries](https://buyopenshop.com/products/c/motorcycle-batteries): 2 items
+- [Mower and trimmer parts](https://buyopenshop.com/products/c/mower-and-trimmer-parts): 4 items
+- [Nutritional yeast](https://buyopenshop.com/products/c/nutritional-yeast): 1 item
+- [OBD2 scanners](https://buyopenshop.com/products/c/obd2-scanners): 2 items
+- [Off-road bumpers](https://buyopenshop.com/products/c/off-road-bumpers): 7 items
+- [Off-road lighting](https://buyopenshop.com/products/c/off-road-lights): 11 items
+- [Oil filters](https://buyopenshop.com/products/c/oil-filters): 2 items
+- [Outdoor power equipment - deck spindle](https://buyopenshop.com/products/c/outdoor-power-equipment-deck-spindle): 1 item
+- [Outdoor power equipment - mower deck belt](https://buyopenshop.com/products/c/outdoor-power-equipment-mower-deck-belt): 2 items
+- [Outdoor wall lights](https://buyopenshop.com/products/c/outdoor-wall-lights): 1 item
+- [Overland storage and mounts](https://buyopenshop.com/products/c/overland-storage): 2 items
+- [Phone cases, screen protectors](https://buyopenshop.com/products/c/phone-cases-screen-protectors): 10 items
+- [Pool and spa parts](https://buyopenshop.com/products/c/pool-and-spa-parts): 8 items
+- [Power-tool batteries](https://buyopenshop.com/products/c/power-tool-batteries): 41 items
+- [Pressure cooker parts](https://buyopenshop.com/products/c/pressure-cooker-parts): 1 item
+- [Printer drums and toner](https://buyopenshop.com/products/c/printer-drums-and-toner): 3 items
+- [RV heated hoses](https://buyopenshop.com/products/c/rv-heated-hoses): 1 item
+- [RV parts](https://buyopenshop.com/products/c/rv-parts): 3 items
+- [Range and oven parts](https://buyopenshop.com/products/c/range-and-oven-parts): 22 items
+- [Range hood filters](https://buyopenshop.com/products/c/range-hood-filters): 1 item
+- [Refrigerator parts](https://buyopenshop.com/products/c/refrigerator-parts): 24 items
+- [Refrigerator water filters](https://buyopenshop.com/products/c/refrigerator-water-filters): 17 items
+- [Replacement batteries (laptop, camera)](https://buyopenshop.com/products/c/replacement-batteries-laptop-camera): 8 items
+- [Reverse-osmosis filter sets](https://buyopenshop.com/products/c/reverse-osmosis-filter-sets): 4 items
+- [Rock sliders](https://buyopenshop.com/products/c/rock-sliders): 2 items
+- [Roof racks](https://buyopenshop.com/products/c/roof-racks): 3 items
+- [Safety signs](https://buyopenshop.com/products/c/safety-signs): 282 items
+- [Saw blades, drill bits](https://buyopenshop.com/products/c/saw-blades-drill-bits): 10 items
+- [Serpentine belts](https://buyopenshop.com/products/c/serpentine-belts): 1 item
+- [Shaver heads](https://buyopenshop.com/products/c/shaver-heads): 3 items
+- [Shower filters](https://buyopenshop.com/products/c/shower-filters): 2 items
+- [Shower heads](https://buyopenshop.com/products/c/shower-heads): 3 items
+- [Skid plates and armor](https://buyopenshop.com/products/c/skid-plates-armor): 71 items
+- [Smart plugs](https://buyopenshop.com/products/c/smart-plugs): 3 items
+- [Sprinkler heads](https://buyopenshop.com/products/c/sprinkler-heads): 2 items
+- [Stand mixer parts](https://buyopenshop.com/products/c/stand-mixer-parts): 1 item
+- [Sump and well pump parts](https://buyopenshop.com/products/c/sump-and-well-pump-parts): 8 items
+- [Thermostat C-wire adapters](https://buyopenshop.com/products/c/thermostat-c-wire-adapters): 6 items
+- [Toilet repair](https://buyopenshop.com/products/c/toilet-repair): 4 items
+- [Toilets](https://buyopenshop.com/products/c/toilets): 1 item
+- [Toothbrush heads](https://buyopenshop.com/products/c/toothbrush-heads): 11 items
+- [Vacuum parts](https://buyopenshop.com/products/c/vacuum-parts): 20 items
+- [Vehicle interior accessories](https://buyopenshop.com/products/c/vehicle-interior): 1 item
+- [Wall plates](https://buyopenshop.com/products/c/wall-plates): 2 items
+- [Wall switches](https://buyopenshop.com/products/c/wall-switches): 2 items
+- [Washer parts](https://buyopenshop.com/products/c/washer-parts): 20 items
+- [Watch accessories](https://buyopenshop.com/products/c/watch-accessories): 1 item
+- [Water heater parts](https://buyopenshop.com/products/c/water-heater-parts): 7 items
+- [Watering timers](https://buyopenshop.com/products/c/watering-timers): 1 item
+- [Whole-home air cleaner filters](https://buyopenshop.com/products/c/whole-home-air-cleaner-filters): 2 items
+- [Wiper blades](https://buyopenshop.com/products/c/wiper-blades): 8 items
+- [Wrestling shoes](https://buyopenshop.com/products/c/wrestling-shoes): 1 item
