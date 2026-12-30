@@ -1,0 +1,201 @@
+# FreshRemoteRoles
+
+> A job board for fully remote work. We check each job for fully remote work before listing it. Apply on the company's own page.
+
+New jobs come straight from company career pages every day.
+
+## Start here
+
+- [Fully remote jobs, checked before listing](https://freshremoteroles.com/): A job board for fully remote work. We check each job for fully remote work before listing it. Apply on the company's own page.
+- [Worldwide remote jobs](https://freshremoteroles.com/worldwide-remote-jobs): Fully remote jobs open to candidates in any country. We check each job for fully remote work before listing it. New roles every day.
+- [About FreshRemoteRoles](https://freshremoteroles.com/about): FreshRemoteRoles is a job board for fully remote work. We check each job for fully remote work before listing it. Apply on the company's own page.
+- [How we verify remote jobs](https://freshremoteroles.com/how-we-verify): We check each job for fully remote work before listing it. Learn where listings come from and how often FreshRemoteRoles updates them.
+- [Source policy](https://freshremoteroles.com/sources): Jobs come from public company career pages. We check each job for fully remote work before listing it. Learn what we show and how companies can opt out.
+
+## Reports
+
+- [Remote hiring reports](https://freshremoteroles.com/reports): See how remote hiring changes over time, which fields have the most openings and how often employers share pay. Based on listings from company career pages.
+- [581 new jobs in the fully remote market (Dec 21 to 27, 2026)](https://freshremoteroles.com/reports/weekly-2026-12-21): Fully remote hiring fell to 581 new jobs, compared with 1,339 in the previous week. Employers shared pay in 61.6% of listings.
+- [How many fully remote jobs are open worldwide? (November 2026)](https://freshremoteroles.com/reports/worldwide-2026-11): You can do the whole job from your kitchen table. Which country can that table be in? 1.2% of new fully remote listings on FreshRemoteRoles were open to applicants worldwide.
+- [Fully remote hiring across all fields (November 2026)](https://freshremoteroles.com/reports/monthly-2026-11): FreshRemoteRoles tracked 6,109 new jobs across all fields. The worldwide share was 1.2%. Employers shared pay in 60% of listings.
+- [How often can you see the salary before applying? (November 2026)](https://freshremoteroles.com/reports/pay-2026-11): You have time for one more application tonight. Would knowing the salary change your pick? 60% of new fully remote listings on FreshRemoteRoles included a pay amount.
+- [Fully remote hiring across all fields (Dec 14 to 20, 2026)](https://freshremoteroles.com/reports/weekly-2026-12-14): Fully remote hiring rose to 1,339 new jobs, compared with 1,049 in the previous week. Openings available worldwide went the other way, from 25 to 19.
+
+## Directories
+
+- [Remote jobs by direction](https://freshremoteroles.com/directions): Browse fully remote jobs by field and see the number of open roles in each. We check each job for fully remote work before listing it.
+- [Remote jobs by country](https://freshremoteroles.com/countries): Browse fully remote jobs by country, with the number of open roles for each. We check each job for fully remote work before listing it.
+- [Companies hiring remotely](https://freshremoteroles.com/companies): Browse companies with open fully remote jobs and see the number of roles at each. We check each job for fully remote work before listing it.
+
+## Remote jobs by direction
+
+- [Remote admin and assistant jobs](https://freshremoteroles.com/remote-admin-jobs): Remote executive assistant and virtual assistant jobs, plus administrative and personal assistant roles. Open worldwide or in your country, updated daily.
+- [Remote writing and education jobs](https://freshremoteroles.com/remote-content-jobs): Remote technical writer and content writer jobs, plus instructional design and online teaching roles. Open worldwide or in your country.
+- [Remote data and AI jobs](https://freshremoteroles.com/remote-data-jobs): Remote data analyst and data scientist jobs, plus machine learning and data engineering roles. Open worldwide or in your country.
+- [Remote design jobs](https://freshremoteroles.com/remote-design-jobs): Remote product designer and UX designer jobs, along with UI, graphic and motion design roles. Open worldwide or in your country, updated every day.
+- [Remote DevOps jobs](https://freshremoteroles.com/remote-devops-jobs): Remote DevOps engineer and SRE jobs for people who run cloud infrastructure with tools like Kubernetes. Open worldwide or in your country, updated daily.
+- [Remote engineering jobs](https://freshremoteroles.com/remote-engineering-jobs): Remote software engineer jobs for frontend, backend and mobile developers. Open worldwide or in your country, with new roles every day.
+- [Remote finance and legal jobs](https://freshremoteroles.com/remote-finance-legal-jobs): Remote accountant and financial analyst jobs, plus legal and compliance roles for attorneys and paralegals. Open worldwide or in your country, updated every day.
+- [Remote healthcare jobs](https://freshremoteroles.com/remote-healthcare-jobs): Remote nurse and therapist jobs in telehealth, plus clinical research and care management roles at health companies. Updated every day.
+- [Remote management and operations jobs](https://freshremoteroles.com/remote-management-jobs): Remote project manager and program manager jobs, plus operations and business analyst roles. Open worldwide or in your country, with new roles every day.
+- [Remote marketing jobs](https://freshremoteroles.com/remote-marketing-jobs): Remote marketing manager jobs in growth and SEO, paid media and product marketing. Open worldwide or in your country, with new roles every day.
+- [Remote HR and recruiting jobs](https://freshremoteroles.com/remote-people-jobs): Remote recruiter and talent acquisition jobs, plus HR business partner and people operations roles. Open worldwide or in your country.
+- [Remote product jobs](https://freshremoteroles.com/remote-product-jobs): Remote product manager and product owner jobs at tech companies, including technical and AI product manager roles. Open worldwide or in your country.
+- [Remote QA and testing jobs](https://freshremoteroles.com/remote-qa-jobs): Remote QA engineer and software tester jobs, from manual testing to test automation. Open worldwide or in your country, with fresh roles every day.
+- [Remote sales jobs](https://freshremoteroles.com/remote-sales-jobs): Remote account executive and SDR jobs, plus account manager and sales engineer roles in B2B and SaaS. Open worldwide or by country.
+- [Remote security jobs](https://freshremoteroles.com/remote-security-jobs): Remote cybersecurity jobs for security engineers, SOC analysts and penetration testers. Open worldwide or in your country, with new roles every day.
+- [Remote customer support jobs](https://freshremoteroles.com/remote-support-jobs): Remote customer support and customer success jobs, including technical support specialist roles. Open worldwide or in your country, updated every day.
+
+## Remote jobs by country
+
+- [Remote jobs in Argentina](https://freshremoteroles.com/remote-jobs-in-argentina): Remote jobs you can do from Argentina: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Armenia](https://freshremoteroles.com/remote-jobs-in-armenia): Remote jobs you can do from Armenia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Australia](https://freshremoteroles.com/remote-jobs-in-australia): Remote jobs you can do from Australia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Belgium](https://freshremoteroles.com/remote-jobs-in-belgium): Remote jobs you can do from Belgium: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Brazil](https://freshremoteroles.com/remote-jobs-in-brazil): Remote jobs you can do from Brazil: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Bulgaria](https://freshremoteroles.com/remote-jobs-in-bulgaria): Remote jobs you can do from Bulgaria: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Canada](https://freshremoteroles.com/remote-jobs-in-canada): Remote jobs you can do from Canada: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Chile](https://freshremoteroles.com/remote-jobs-in-chile): Remote jobs you can do from Chile: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in China](https://freshremoteroles.com/remote-jobs-in-china): Remote jobs you can do from China: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Colombia](https://freshremoteroles.com/remote-jobs-in-colombia): Remote jobs you can do from Colombia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Croatia](https://freshremoteroles.com/remote-jobs-in-croatia): Remote jobs you can do from Croatia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Cyprus](https://freshremoteroles.com/remote-jobs-in-cyprus): Remote jobs you can do from Cyprus: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the Czech Republic](https://freshremoteroles.com/remote-jobs-in-czech-republic): Remote jobs you can do from the Czech Republic: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Denmark](https://freshremoteroles.com/remote-jobs-in-denmark): Remote jobs you can do from Denmark: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the Dominican Republic](https://freshremoteroles.com/remote-jobs-in-dominican-republic): Remote jobs you can do from the Dominican Republic: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Egypt](https://freshremoteroles.com/remote-jobs-in-egypt): Remote jobs you can do from Egypt: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Estonia](https://freshremoteroles.com/remote-jobs-in-estonia): Remote jobs you can do from Estonia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Finland](https://freshremoteroles.com/remote-jobs-in-finland): Remote jobs you can do from Finland: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in France](https://freshremoteroles.com/remote-jobs-in-france): Remote jobs you can do from France: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Georgia](https://freshremoteroles.com/remote-jobs-in-georgia): Remote jobs you can do from Georgia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Germany](https://freshremoteroles.com/remote-jobs-in-germany): Remote jobs you can do from Germany: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Hong Kong](https://freshremoteroles.com/remote-jobs-in-hong-kong): Remote jobs you can do from Hong Kong: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Hungary](https://freshremoteroles.com/remote-jobs-in-hungary): Remote jobs you can do from Hungary: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in India](https://freshremoteroles.com/remote-jobs-in-india): Remote jobs you can do from India: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Ireland](https://freshremoteroles.com/remote-jobs-in-ireland): Remote jobs you can do from Ireland: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Italy](https://freshremoteroles.com/remote-jobs-in-italy): Remote jobs you can do from Italy: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Japan](https://freshremoteroles.com/remote-jobs-in-japan): Remote jobs you can do from Japan: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Kenya](https://freshremoteroles.com/remote-jobs-in-kenya): Remote jobs you can do from Kenya: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Latvia](https://freshremoteroles.com/remote-jobs-in-latvia): Remote jobs you can do from Latvia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Lithuania](https://freshremoteroles.com/remote-jobs-in-lithuania): Remote jobs you can do from Lithuania: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Malaysia](https://freshremoteroles.com/remote-jobs-in-malaysia): Remote jobs you can do from Malaysia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Mexico](https://freshremoteroles.com/remote-jobs-in-mexico): Remote jobs you can do from Mexico: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the Netherlands](https://freshremoteroles.com/remote-jobs-in-netherlands): Remote jobs you can do from the Netherlands: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in New Zealand](https://freshremoteroles.com/remote-jobs-in-new-zealand): Remote jobs you can do from New Zealand: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Nigeria](https://freshremoteroles.com/remote-jobs-in-nigeria): Remote jobs you can do from Nigeria: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Peru](https://freshremoteroles.com/remote-jobs-in-peru): Remote jobs you can do from Peru: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the Philippines](https://freshremoteroles.com/remote-jobs-in-philippines): Remote jobs you can do from the Philippines: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Poland](https://freshremoteroles.com/remote-jobs-in-poland): Remote jobs you can do from Poland: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Portugal](https://freshremoteroles.com/remote-jobs-in-portugal): Remote jobs you can do from Portugal: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Romania](https://freshremoteroles.com/remote-jobs-in-romania): Remote jobs you can do from Romania: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Serbia](https://freshremoteroles.com/remote-jobs-in-serbia): Remote jobs you can do from Serbia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Singapore](https://freshremoteroles.com/remote-jobs-in-singapore): Remote jobs you can do from Singapore: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Slovakia](https://freshremoteroles.com/remote-jobs-in-slovakia): Remote jobs you can do from Slovakia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Slovenia](https://freshremoteroles.com/remote-jobs-in-slovenia): Remote jobs you can do from Slovenia: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in South Africa](https://freshremoteroles.com/remote-jobs-in-south-africa): Remote jobs you can do from South Africa: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in South Korea](https://freshremoteroles.com/remote-jobs-in-south-korea): Remote jobs you can do from South Korea: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Spain](https://freshremoteroles.com/remote-jobs-in-spain): Remote jobs you can do from Spain: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Sweden](https://freshremoteroles.com/remote-jobs-in-sweden): Remote jobs you can do from Sweden: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Switzerland](https://freshremoteroles.com/remote-jobs-in-switzerland): Remote jobs you can do from Switzerland: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Turkey](https://freshremoteroles.com/remote-jobs-in-turkey): Remote jobs you can do from Turkey: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in Ukraine](https://freshremoteroles.com/remote-jobs-in-ukraine): Remote jobs you can do from Ukraine: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the United Arab Emirates](https://freshremoteroles.com/remote-jobs-in-united-arab-emirates): Remote jobs you can do from the United Arab Emirates: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the United Kingdom](https://freshremoteroles.com/remote-jobs-in-united-kingdom): Remote jobs you can do from the United Kingdom: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+- [Remote jobs in the United States](https://freshremoteroles.com/remote-jobs-in-united-states): Remote jobs you can do from the United States: engineering, sales, support, design and more, open to candidates living there. New roles every day.
+
+## Remote jobs by technology
+
+- [Remote Angular jobs](https://freshremoteroles.com/remote-angular-jobs): Fully remote Angular jobs, checked before listing. New roles come straight from company career pages every day.
+- [Remote C# jobs](https://freshremoteroles.com/remote-csharp-jobs): Fully remote C# jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote .NET jobs](https://freshremoteroles.com/remote-dotnet-jobs): Fully remote .NET jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote Go jobs](https://freshremoteroles.com/remote-golang-jobs): Fully remote Go jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote Java jobs](https://freshremoteroles.com/remote-java-jobs): Fully remote Java jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote JavaScript jobs](https://freshremoteroles.com/remote-javascript-jobs): Fully remote JavaScript jobs, checked before listing. New roles come straight from company career pages every day.
+- [Remote Kotlin jobs](https://freshremoteroles.com/remote-kotlin-jobs): Fully remote Kotlin jobs, checked before listing. New roles come straight from company career pages every day.
+- [Remote Node.js jobs](https://freshremoteroles.com/remote-nodejs-jobs): Fully remote Node.js jobs, checked before listing. New roles come straight from company career pages every day.
+- [Remote Python jobs](https://freshremoteroles.com/remote-python-jobs): Fully remote Python jobs, checked before listing. New roles come straight from company career pages every day.
+- [Remote React jobs](https://freshremoteroles.com/remote-react-jobs): Fully remote React jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote Ruby jobs](https://freshremoteroles.com/remote-ruby-jobs): Fully remote Ruby jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote Rust jobs](https://freshremoteroles.com/remote-rust-jobs): Fully remote Rust jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+- [Remote TypeScript jobs](https://freshremoteroles.com/remote-typescript-jobs): Fully remote TypeScript jobs, checked before listing. New roles come straight from company career pages every day.
+- [Remote Vue jobs](https://freshremoteroles.com/remote-vue-jobs): Fully remote Vue jobs, checked before listing. New roles come straight from company career pages every day. We check each job for fully remote work before listing it.
+
+## Remote companies by country
+
+- [Remote companies hiring worldwide](https://freshremoteroles.com/remote-companies-hiring-worldwide): Companies with fully remote jobs open to people in any country, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Argentina](https://freshremoteroles.com/remote-companies-in-argentina): Companies with fully remote jobs open to people living in Argentina, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Australia](https://freshremoteroles.com/remote-companies-in-australia): Companies with fully remote jobs open to people living in Australia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Austria](https://freshremoteroles.com/remote-companies-in-austria): Companies with fully remote jobs open to people living in Austria, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Belgium](https://freshremoteroles.com/remote-companies-in-belgium): Companies with fully remote jobs open to people living in Belgium, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Brazil](https://freshremoteroles.com/remote-companies-in-brazil): Companies with fully remote jobs open to people living in Brazil, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Bulgaria](https://freshremoteroles.com/remote-companies-in-bulgaria): Companies with fully remote jobs open to people living in Bulgaria, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Canada](https://freshremoteroles.com/remote-companies-in-canada): Companies with fully remote jobs open to people living in Canada, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Chile](https://freshremoteroles.com/remote-companies-in-chile): Companies with fully remote jobs open to people living in Chile, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in China](https://freshremoteroles.com/remote-companies-in-china): Companies with fully remote jobs open to people living in China, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Colombia](https://freshremoteroles.com/remote-companies-in-colombia): Companies with fully remote jobs open to people living in Colombia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Costa Rica](https://freshremoteroles.com/remote-companies-in-costa-rica): Companies with fully remote jobs open to people living in Costa Rica, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Croatia](https://freshremoteroles.com/remote-companies-in-croatia): Companies with fully remote jobs open to people living in Croatia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Cyprus](https://freshremoteroles.com/remote-companies-in-cyprus): Companies with fully remote jobs open to people living in Cyprus, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the Czech Republic](https://freshremoteroles.com/remote-companies-in-czech-republic): Companies with fully remote jobs open to people living in the Czech Republic, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Denmark](https://freshremoteroles.com/remote-companies-in-denmark): Companies with fully remote jobs open to people living in Denmark, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the Dominican Republic](https://freshremoteroles.com/remote-companies-in-dominican-republic): Companies with fully remote jobs open to people living in the Dominican Republic, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Egypt](https://freshremoteroles.com/remote-companies-in-egypt): Companies with fully remote jobs open to people living in Egypt, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Estonia](https://freshremoteroles.com/remote-companies-in-estonia): Companies with fully remote jobs open to people living in Estonia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Finland](https://freshremoteroles.com/remote-companies-in-finland): Companies with fully remote jobs open to people living in Finland, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in France](https://freshremoteroles.com/remote-companies-in-france): Companies with fully remote jobs open to people living in France, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Georgia](https://freshremoteroles.com/remote-companies-in-georgia): Companies with fully remote jobs open to people living in Georgia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Germany](https://freshremoteroles.com/remote-companies-in-germany): Companies with fully remote jobs open to people living in Germany, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Greece](https://freshremoteroles.com/remote-companies-in-greece): Companies with fully remote jobs open to people living in Greece, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Hong Kong](https://freshremoteroles.com/remote-companies-in-hong-kong): Companies with fully remote jobs open to people living in Hong Kong, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Hungary](https://freshremoteroles.com/remote-companies-in-hungary): Companies with fully remote jobs open to people living in Hungary, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in India](https://freshremoteroles.com/remote-companies-in-india): Companies with fully remote jobs open to people living in India, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Indonesia](https://freshremoteroles.com/remote-companies-in-indonesia): Companies with fully remote jobs open to people living in Indonesia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Ireland](https://freshremoteroles.com/remote-companies-in-ireland): Companies with fully remote jobs open to people living in Ireland, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Israel](https://freshremoteroles.com/remote-companies-in-israel): Companies with fully remote jobs open to people living in Israel, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Italy](https://freshremoteroles.com/remote-companies-in-italy): Companies with fully remote jobs open to people living in Italy, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Japan](https://freshremoteroles.com/remote-companies-in-japan): Companies with fully remote jobs open to people living in Japan, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Kazakhstan](https://freshremoteroles.com/remote-companies-in-kazakhstan): Companies with fully remote jobs open to people living in Kazakhstan, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Latvia](https://freshremoteroles.com/remote-companies-in-latvia): Companies with fully remote jobs open to people living in Latvia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Lithuania](https://freshremoteroles.com/remote-companies-in-lithuania): Companies with fully remote jobs open to people living in Lithuania, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Malaysia](https://freshremoteroles.com/remote-companies-in-malaysia): Companies with fully remote jobs open to people living in Malaysia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Malta](https://freshremoteroles.com/remote-companies-in-malta): Companies with fully remote jobs open to people living in Malta, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Mexico](https://freshremoteroles.com/remote-companies-in-mexico): Companies with fully remote jobs open to people living in Mexico, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the Netherlands](https://freshremoteroles.com/remote-companies-in-netherlands): Companies with fully remote jobs open to people living in the Netherlands, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in New Zealand](https://freshremoteroles.com/remote-companies-in-new-zealand): Companies with fully remote jobs open to people living in New Zealand, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Panama](https://freshremoteroles.com/remote-companies-in-panama): Companies with fully remote jobs open to people living in Panama, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Peru](https://freshremoteroles.com/remote-companies-in-peru): Companies with fully remote jobs open to people living in Peru, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the Philippines](https://freshremoteroles.com/remote-companies-in-philippines): Companies with fully remote jobs open to people living in the Philippines, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Poland](https://freshremoteroles.com/remote-companies-in-poland): Companies with fully remote jobs open to people living in Poland, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Portugal](https://freshremoteroles.com/remote-companies-in-portugal): Companies with fully remote jobs open to people living in Portugal, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Romania](https://freshremoteroles.com/remote-companies-in-romania): Companies with fully remote jobs open to people living in Romania, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Serbia](https://freshremoteroles.com/remote-companies-in-serbia): Companies with fully remote jobs open to people living in Serbia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Singapore](https://freshremoteroles.com/remote-companies-in-singapore): Companies with fully remote jobs open to people living in Singapore, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Slovakia](https://freshremoteroles.com/remote-companies-in-slovakia): Companies with fully remote jobs open to people living in Slovakia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Slovenia](https://freshremoteroles.com/remote-companies-in-slovenia): Companies with fully remote jobs open to people living in Slovenia, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in South Africa](https://freshremoteroles.com/remote-companies-in-south-africa): Companies with fully remote jobs open to people living in South Africa, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in South Korea](https://freshremoteroles.com/remote-companies-in-south-korea): Companies with fully remote jobs open to people living in South Korea, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Spain](https://freshremoteroles.com/remote-companies-in-spain): Companies with fully remote jobs open to people living in Spain, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Sweden](https://freshremoteroles.com/remote-companies-in-sweden): Companies with fully remote jobs open to people living in Sweden, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Switzerland](https://freshremoteroles.com/remote-companies-in-switzerland): Companies with fully remote jobs open to people living in Switzerland, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Thailand](https://freshremoteroles.com/remote-companies-in-thailand): Companies with fully remote jobs open to people living in Thailand, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Turkey](https://freshremoteroles.com/remote-companies-in-turkey): Companies with fully remote jobs open to people living in Turkey, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Ukraine](https://freshremoteroles.com/remote-companies-in-ukraine): Companies with fully remote jobs open to people living in Ukraine, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the United Arab Emirates](https://freshremoteroles.com/remote-companies-in-united-arab-emirates): Companies with fully remote jobs open to people living in the United Arab Emirates, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the United Kingdom](https://freshremoteroles.com/remote-companies-in-united-kingdom): Companies with fully remote jobs open to people living in the United Kingdom, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in the United States](https://freshremoteroles.com/remote-companies-in-united-states): Companies with fully remote jobs open to people living in the United States, taken from their own career pages, with the open roles at each.
+- [Remote companies hiring in Uruguay](https://freshremoteroles.com/remote-companies-in-uruguay): Companies with fully remote jobs open to people living in Uruguay, taken from their own career pages, with the open roles at each.
+
+## Developer guides
+
+- [FreshRemoteRoles for developers](https://freshremoteroles.com/developers): Sync open jobs from company career pages, search for fully remote roles in your assistant, or subscribe to new listings in your feed reader.
+- [Jobs API reference](https://freshremoteroles.com/developers/api): Fetch every open fully remote role or sync a filtered snapshot. Use the REST API to display jobs on your site and keep listings up to date.
+- [Connect a job search assistant](https://freshremoteroles.com/developers/mcp): Connect your MCP client to FreshRemoteRoles to find verified fully remote jobs, check where each company hires and read a role's requirements.
+- [Subscribe to remote jobs with RSS](https://freshremoteroles.com/developers/rss): Receive new fully remote jobs in your feed reader. Choose all new listings, a direction, a country, a hiring region or worldwide opportunities.
+
+## Optional
+
+- [Sitemap](https://freshremoteroles.com/sitemap.xml): pages available for search indexing
+- [Contact FreshRemoteRoles](https://freshremoteroles.com/contact): How to reach FreshRemoteRoles: write to us by email, report a mistake on a job, remove your company or follow our Telegram channel.
+- [Remove your company from FreshRemoteRoles](https://freshremoteroles.com/opt-out): Ask us to stop listing your company's jobs. Send the request from an email address on your company's own domain.
+- [Privacy policy](https://freshremoteroles.com/privacy): How FreshRemoteRoles handles personal data, on what basis, how long we keep it, and how to use your rights or remove a company.
+- [Terms of use](https://freshremoteroles.com/terms): The rules for using FreshRemoteRoles: acceptable use, content from employers, applying on the employer's site and what we do not guarantee.
